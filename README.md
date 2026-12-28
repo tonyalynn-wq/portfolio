@@ -16,8 +16,8 @@ As a perpetual student in life, I am learning more about data science and analyt
 
 ### 1. Real Estate Analysis
 A close look at a residential real estate dataset and the impacts different features have on sale price.
-* [Source Code]([https://github.com](https://github.com/tonyalynn-wq/residential_real_estate_1.git))
+* [Real Estate]([https://github.com](https://github.com/tonyalynn-wq/residential_real_estate_1.git))
 
 ### 2. SpaceX IBM Capstone
 Analysis of SpaceX's ability to reuse rocket boosters.
-* [Source Code](https://github.com)
+* [SpaceX]([https://github.com](https://github.com/tonyalynn-wq/coursera_spacex))
